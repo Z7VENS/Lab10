@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>UCR - Lab 10</title>
+    <style>
+        body {
+            background-color: #f0f2f5;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 50px;
+            gap: 50px;
+        }
+
+        ucr-signage {
+            --ucr-signage-bg: #05265e; 
+            --ucr-signage-accent: #f1c40f; 
+        }
+
+       
+        ucr-poster::part(message-box) {
+            border: 2px solid #9244ac;
+            box-shadow: 0 0 10px rgba(146, 68, 172, 0.5);
+        }
+
+       
+        .section-item svg { width: 20px; fill: currentColor; }
+    </style>
+    <script type="module" src="./src/UcrSignage.js"></script>
+    <script type="module" src="./src/UcrPoster.js"></script>
+</head>
+<body>
+
+    
+   <ucr-signage>
+    <div slot="items">
+        <span>Aulas 5, 6, 7</span>
+        <svg style="width:20px; fill:currentColor" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+    </div>
+    
+    <div slot="items">
+        <span>Apoyo Informático</span>
+        <svg style="width:20px; fill:currentColor" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+    </div>
+    
+    <div slot="items">
+        <span>Laboratorio 1 y 2</span>
+        <svg style="width:20px; fill:currentColor" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+    </div>
+    
+    <div slot="items">
+        <span>Coordinación</span>
+        <svg style="width:20px; fill:currentColor" viewBox="0 0 24 24"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+    </div>
+</ucr-signage>
+
+<ucr-poster img-src="img/poster.jpg" title-top="LA SEDE" title-bottom="TE ACOMPAÑA">
+    <div slot="custom-message">
+        <p style="margin:0; font-size: 0.9rem; font-weight: bold;">El respeto no se negocia</p>
+        <h2 style="margin:0; font-size: 1.3rem;">¡Pará ya de acosar!</h2>
+    </div>
+</ucr-poster>
+
+</body>
+</html>
